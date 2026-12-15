@@ -47,7 +47,7 @@ inspect = [
     "openai==3.46.0",  # Inspect's openai-api provider (the reference subject on other endpoints)
 ]
 sign = [
-    "sigstore==4.5.1",
+    "sigstore==4.6.0",
 ]
 baseline = [
     "bandit[sarif]==1.9.4",
