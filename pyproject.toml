@@ -43,7 +43,7 @@ aureproof = "aureproof.cli.main:app"
 inspect = [
     "anthropic>=1.13,<3",
     "inspect-ai==0.3.297",
-    "inspect-swe==0.2.72",
+    "inspect-swe==0.3.6",
     "openai==3.46.0",  # Inspect's openai-api provider (the reference subject on other endpoints)
 ]
 sign = [
